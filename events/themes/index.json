@@ -89,7 +89,7 @@
     "author": "Yash12007",
     "version": "1.1",
     "logo": "https://whirlsen.yash12007.com/Assets/WinterSnow.png",
-    "bg-main": "#0B132B",
+    "bg-main": "url('https://whirlsen.yash12007.com/Assets/snow.jpeg')",
     "text-main": "#E0FBFC",
     "text-secondary": "#64DFDF",
     "accent": "#4EA8DE",
